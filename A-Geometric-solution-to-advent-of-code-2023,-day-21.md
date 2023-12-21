@@ -8,16 +8,16 @@ here.
 
 ## The first observation - Parity
 
-In part 1, we were given a relatively basic pathfinding problem: how many spaces can you reach in exactly 64 steps? You are
-allowed to backtrack. It's easy enough to use BFS to find all the squares that you can reach in <=64 steps, but which ones
+In part 1, we were given a relatively basic pathfinding problem: how many tiles can you reach in exactly 64 steps? You are
+allowed to backtrack. It's easy enough to use BFS (breadth-first search) to find all the squares that you can reach in <=64 steps, but which ones
 can you backtrack to?
 
-It turns out that each square has a **parity**: a square can either be reached in an even number of steps or an odd number of
-steps, but there are NO squares that can be reached in an odd number of steps through one path, and an even number of steps
+It turns out that each square has a **parity**: a tile can either be reached in an even number of steps or an odd number of
+steps, but there are NO tiles that can be reached in an odd number of steps through one path, and an even number of steps
 through a different path.
 
-So the solution to part 1 is as simple as using BFS (Breadth-First Search) to find all the distances from the centre, then just counting all the squares
-that can be reached in <=64 steps AND has even parity. But don't throw away your list of shortest paths, we'll need it.
+So the solution to part 1 is as simple as using BFS to find the distances of the shortest paths from the centre to each tile, then just counting all the tiles
+that can be reached in <=64 steps AND have even parity. But don't throw away your list of shortest paths, we'll need it.
 
 ## The second observation - The length we have to traverse
 
