@@ -73,7 +73,7 @@ For each of the 4 corners, there are (n + 1) purple (odd) ones, and n orange (ev
 
 So finally, our equation looks like this:
 
-![equation](https://github.com/villuna/aoc23/assets/26054772/8462bfaf-a45f-4c47-b5db-436f54b6a81c)
+![equation](https://github.com/villuna/aoc23/assets/26054772/2c929f7a-3249-402b-bde8-c3a470e308d0)
 
 Which, in my solution, looks a bit like this:
 
