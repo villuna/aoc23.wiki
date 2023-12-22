@@ -1,6 +1,6 @@
 # AOC23, A Geometric Solution to Day 21
 
-Code for my solution is here https://github.com/villuna/aoc23/blob/main/rust/src/day21.rs sorry about the mess. Also, I credit my friends from the uq computing society discord for figuring out that there was something fishy about the input data.
+Code for my solution is here https://github.com/villuna/aoc23/blob/main/rust/src/day21.rs. Also, I credit my friends from the uq computing society discord for figuring out that there was something fishy about the input data.
 
 I figured this out after banging my head against the wall trying to implement some kind of memoised brute force search solution,
 but realised this after looking at our input. This solution only requires basic geometric intuition, there'll be no crazy maths
