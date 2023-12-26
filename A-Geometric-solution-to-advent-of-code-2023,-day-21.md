@@ -90,7 +90,7 @@ let odd_full = visited.values().filter(|v| **v % 2 == 1).count();
 let n = ((26501365 - (env.dim.0 / 2)) / env.dim.0) as usize;
 assert_eq!(n, 202300);
 
-let p2 = ((n+1)*(n*1)) * odd_full + (n*n) * even_full - (n+1) * odd_corners + n * even_corners;
+let p2 = ((n+1)*(n+1)) * odd_full + (n*n) * even_full - (n+1) * odd_corners + n * even_corners;
 ```
 
 And indeed, this gives us the correct answer.
